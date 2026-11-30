@@ -1,0 +1,14 @@
+
+# Exclude test scripts
+AgroVision_Lite/test_rag.py
+inspect_images.py
+
+# Exclude dataset and temporary files
+dataset/
+.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# Exclude Python environments
+.venv/
+venv/
